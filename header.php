@@ -52,7 +52,7 @@ $xm_cart_count = ( function_exists( 'WC' ) && WC()->cart ) ? WC()->cart->get_car
 				<?php if ( function_exists( 'wc_get_cart_url' ) ) : ?>
 					<a class="xm-icon-link" href="<?php echo esc_url( wc_get_cart_url() ); ?>" aria-label="<?php esc_attr_e( 'View shopping cart', 'xpranzo-market' ); ?>">
 						<span class="xm-cart-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 8h11l1.2 12h-13L6.5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="xm-cart-count"><?php echo esc_html( $xm_cart_count ); ?></span></span>
-						<span class="xm-account-label"><?php esc_html_e( 'My Cart - ', 'xpranzo-market' ); ?><?php echo wp_kses_post( function_exists( 'WC' ) && WC()->cart ? WC()->cart->get_cart_total() : wc_price( 0 ) ); ?></span>
+						<span class="xm-account-label"><?php esc_html_e( 'My Cart - ', 'xpranzo-market' ); ?><?php echo wp_kses_post( function_exists( 'WC' ) && WC()->cart ? WC()->cart->get_cart_total() : ( function_exists( 'wc_price' ) ? wc_price( 0 ) : '$0.00' ) ); ?></span>
 					</a>
 				<?php endif; ?>
 			</div>
