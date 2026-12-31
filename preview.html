@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shop fresh produce, groceries and neighbourhood favourites at Xpranzo.">
+  <title>Xpranzo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <div class="xm-topbar">
+    <div class="xm-wrap xm-topbar-inner">
+      <span>Your neighbourhood market, delivered to your door</span>
+      <div class="xm-top-links"><a href="/contact/">Customer Support</a><a href="/my-account/wishlist/">Wishlist</a></div>
+    </div>
+  </div>
+  <header class="xm-site-header">
+    <div class="xm-main-head">
+      <div class="xm-wrap xm-head-grid">
+        <a class="xm-brand" href="/" aria-label="Xpranzo"><img class="xm-logo xm-logo-full" src="assets/images/xpranzo-logo.svg" alt="Xpranzo"><img class="xm-logo xm-logo-mark" src="assets/images/xpranzo-mark.svg" alt="Xpranzo"></a>
+        <form class="xm-search" role="search" method="get" action="/">
+          <label class="xm-sr-only" for="preview-category">Search category</label>
+          <span class="xm-category-select"><select id="preview-category" name="product_cat"><option value="">All Categories</option></select><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 6 5 5 5-5"/></svg></span>
+          <label class="xm-sr-only" for="preview-search">Search products</label>
+          <input id="preview-search" type="search" name="s" placeholder="Search products…" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="xm-search-suggestions">
+          <input type="hidden" name="post_type" value="product">
+          <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.2 4.2"/></svg></button>
+          <ul id="xm-search-suggestions" class="xm-search-suggestions" role="listbox" aria-label="Product suggestions" hidden></ul>
+        </form>
+        <div class="xm-head-actions"><button class="xm-icon-link xm-cart-trigger" type="button" aria-label="Open My Cart" aria-expanded="false" aria-controls="xm-cart-drawer"><span class="xm-cart-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 8h11l1.2 12h-13L6.5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="xm-cart-count">0</span></span><span class="xm-account-label">My Cart - <span class="xm-cart-total">$0.00</span></span></button></div>
+      </div>
+    </div>
+    <div class="xm-nav-bar">
+      <div class="xm-wrap xm-nav-inner">
+          <button class="xm-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="xm-primary-menu"><span class="xm-menu-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span></button>
+        <nav id="xm-primary-menu" class="xm-nav" aria-label="Primary navigation"><ul><li><a href="/">Home</a></li><li><a href="/shop/">Deals</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
+        <div class="xm-stores-wrap"><button class="xm-stores-button" type="button" aria-expanded="false" aria-controls="xm-stores-menu">Stores <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 6 5 5 5-5"/></svg></button><ul id="xm-stores-menu" class="xm-stores-menu"><li><a href="#"><span class="xm-store-logo xm-store-logo--xtra"><img src="assets/images/stores/XTRA%20FOODS.png" alt=""></span><span>Xtra Foods</span></a></li><li><a href="#"><span class="xm-store-logo xm-store-logo--jta"><img src="assets/images/stores/JTA%20Supermarket.png" alt=""></span><span>JTA Supermarkets</span></a></li><li><a href="#"><span class="xm-store-logo xm-store-logo--tru-valu"><img src="assets/images/stores/Tru%20Valu.png" alt=""></span><span>Tru Valu</span></a></li><li><a href="#"><span class="xm-store-logo xm-store-logo--ss-persad"><img src="assets/images/stores/S%26S%20PERSAD%20Supermarket.png" alt=""></span><span>S&amp;S Persad</span></a></li><li><a href="#"><span class="xm-store-logo xm-store-logo--massy"><img src="assets/images/stores/Massy%20Stores%20Supermarket.png" alt=""></span><span>Massy Stores</span></a></li><li><a href="#"><span class="xm-store-logo xm-store-logo--food-basket"><img src="assets/images/stores/Food%20Basket%20Superstore.png" alt=""></span><span>Food Basket</span></a></li></ul></div>
+        <div class="xm-account-wrap"><button class="xm-account" type="button" aria-expanded="false" aria-controls="xm-account-menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.25"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/></svg><span>Account</span><svg class="xm-account-chevron" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 6 5 5 5-5"/></svg></button><ul id="xm-account-menu" class="xm-account-menu"><li><a href="/my-account/">Register</a></li><li><a href="/my-account/">Login</a></li></ul></div>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="xm-home">
+    <div class="xm-wrap xm-home-grid">
+      <aside class="xm-sidebar" aria-label="Store categories and services">
+        <section class="xm-panel">
+          <h2 class="xm-panel-title">Categories</h2>
+          <ul class="xm-category-list">
+            <li><a href="/shop/"><span>Fresh Produce</span><span class="xm-chevron" aria-hidden="true">›</span></a></li>
+            <li><a href="/shop/"><span>Meat &amp; Seafood</span><span class="xm-chevron" aria-hidden="true">›</span></a></li>
+            <li><a href="/shop/"><span>Pantry</span><span class="xm-chevron" aria-hidden="true">›</span></a></li>
+            <li><a href="/shop/"><span>Dairy &amp; Eggs</span><span class="xm-chevron" aria-hidden="true">›</span></a></li>
+            <li><a href="/shop/"><span>Bakery</span><span class="xm-chevron" aria-hidden="true">›</span></a></li>
+            <li><a href="/shop/"><span>Beverages</span><span class="xm-chevron" aria-hidden="true">›</span></a></li>
+            <li><a href="/shop/"><span>Snacks</span><span class="xm-chevron" aria-hidden="true">›</span></a></li>
+            <li><a href="/shop/"><span>Household</span><span class="xm-chevron" aria-hidden="true">›</span></a></li>
+          </ul>
+          <a class="xm-more-link" href="/shop/">＋ More Categories</a>
+        </section>
+        <section class="xm-panel"><h2 class="xm-panel-title">Deal of the Day</h2><div class="xm-deal-body xm-deal-promo"><a class="xm-deal-image-link" href="/shop/"><img src="assets/images/hf_20261231_185024_c59591b5b146c18c21987e8b623b773e4338a2ed79fa60a19932f9c1b885fd8f_4a63fe18-c940-4e92-855c-268e741426d8.png" alt="STAG Lager 275ml case promotion" loading="lazy"></a><a class="xm-text-link" href="/shop/">Shop the deal</a></div></section>
+        <section class="xm-panel"><h2 class="xm-panel-title">Our Services</h2><div class="xm-services"><div class="xm-service"><span class="xm-service-icon">⌂</span><span><b>Convenient delivery</b><small>To your neighbourhood</small></span></div><div class="xm-service"><span class="xm-service-icon">♡</span><span><b>Quality you can trust</b><small>Carefully selected goods</small></span></div><div class="xm-service"><span class="xm-service-icon">↻</span><span><b>Easy order support</b><small>We’re here to help</small></span></div></div></section>
+        <section id="xm-newsletter" class="xm-newsletter" aria-labelledby="xm-newsletter-title"><h2 id="xm-newsletter-title">Newsletter</h2><div class="xm-newsletter-body"><svg class="xm-newsletter-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 29 55 8 38 56 29 35 8 29Z"/><path d="m29 35 26-27M29 35l-1 15-8-12"/></svg><p>Get email updates about our latest shop news and special offers.</p><form class="xm-newsletter-form" action="#xm-newsletter" method="post"><label class="xm-sr-only" for="xm-newsletter-email">Your email address</label><input id="xm-newsletter-email" type="email" name="email" placeholder="Enter your email address" autocomplete="email" required><button type="submit">Subscribe</button><p class="xm-newsletter-status" aria-live="polite"></p></form></div></section>
+      </aside>
+      <div class="xm-main-content">
+        <section class="xm-hero" aria-label="Featured grocery offers" aria-roledescription="carousel">
+          <div class="xm-hero-track">
+            <article class="xm-hero-slide is-active" aria-hidden="false" aria-roledescription="slide" aria-label="1 of 4"><img class="xm-hero-image xm-hero-image-carnival" src="assets/images/hf_20261231_180648_13026b04f8c9fb282f8b0ba421fbad282bb7550cf4a7dff1013100c324048e2b_77a8f6e7-d1a5-4ae1-9edb-e533d18b2f8a.png" alt="Carnival promotion with prizes and featured brands"></article>
+            <article class="xm-hero-slide" aria-hidden="true" aria-roledescription="slide" aria-label="2 of 4" inert><img class="xm-hero-image" src="assets/images/hero-grocery.jpg" alt="Fresh vegetables displayed at a grocery market" loading="lazy"><div class="xm-hero-copy"><span class="xm-eyebrow">Fresh from the market</span><h1>Good food starts here</h1><p>Shop fresh vegetables and everyday favourites for your table.</p><a class="xm-button" href="/shop/">Shop now</a></div></article>
+            <article class="xm-hero-slide" aria-hidden="true" aria-roledescription="slide" aria-label="3 of 4" inert><img class="xm-hero-image" src="assets/images/hero-fruit.jpg" alt="A colorful selection of fresh tropical fruits" loading="lazy"><div class="xm-hero-copy"><span class="xm-eyebrow">Brighten your basket</span><h2>Fruitful days ahead</h2><p>Discover vibrant fruit and delicious picks for the whole family.</p><a class="xm-button" href="/shop/">Explore fruit</a></div></article>
+            <article class="xm-hero-slide" aria-hidden="true" aria-roledescription="slide" aria-label="4 of 4" inert><img class="xm-hero-image" src="assets/images/hero-fresh.jpg" alt="A fresh, colorful bowl of vegetables and wholesome ingredients" loading="lazy"><div class="xm-hero-copy"><span class="xm-eyebrow">Make every meal matter</span><h2>Fresh choices, every day</h2><p>Bring home quality ingredients and make something wonderful.</p><a class="xm-button" href="/shop/">Browse the shop</a></div></article>
+          </div>
+        </section>
+        <section id="xm-category-strip" class="xm-category-strip" aria-label="Shop popular categories">
+          <a class="xm-category-tile" href="/shop/"><span class="xm-category-art"><img src="assets/images/category-produce.jpg" alt="Fresh produce"></span><span>Produce</span></a><a class="xm-category-tile" href="/shop/"><span class="xm-category-art"><img src="assets/images/category-pantry.jpg" alt="Pantry groceries"></span><span>Pantry</span></a><a class="xm-category-tile" href="/shop/"><span class="xm-category-art"><img src="assets/images/category-bakery.jpg" alt="Fresh bakery items"></span><span>Bakery</span></a><a class="xm-category-tile" href="/shop/"><span class="xm-category-art"><img src="assets/images/category-fruit.jpg" alt="Fresh fruit"></span><span>Fruit</span></a><a class="xm-category-tile" href="/shop/"><span class="xm-category-art"><img src="assets/images/category-vegetables.jpg" alt="Fresh vegetables"></span><span>Vegetables</span></a><a class="xm-category-tile" href="/shop/"><span class="xm-category-art"><img src="assets/images/category-snacks.jpg" alt="Snacks"></span><span>Snacks</span></a>
+        </section>
+        <section id="xm-latest-products" class="xm-section" aria-labelledby="xm-products-title">
+          <div class="xm-section-head"><div><h2 id="xm-products-title">Fresh in the market</h2><p>A few favourites to get your basket started.</p></div><a class="xm-text-link" href="/shop/">View all products →</a></div>
+          <div class="xm-products">
+            <article class="xm-product" data-product-id="avocado"><a class="xm-product-image" href="#xm-latest-products"><img src="assets/images/category-produce.jpg" alt="Fresh green produce from the market" loading="lazy"></a><div class="xm-product-info"><span class="xm-product-category">Fresh Produce</span><a class="xm-product-name" href="#xm-latest-products">Ripe Hass Avocados</a><div class="xm-product-price">$2.49 each</div><button class="button xm-product-add" type="button" data-add-product="avocado">Add to cart</button></div></article>
+            <article class="xm-product" data-product-id="fruit-box"><a class="xm-product-image" href="#xm-latest-products"><img src="assets/images/category-fruit.jpg" alt="Colorful tropical fruit selection" loading="lazy"></a><div class="xm-product-info"><span class="xm-product-category">Fruit</span><a class="xm-product-name" href="#xm-latest-products">Tropical Fruit Box</a><div class="xm-product-price">$12.99</div><button class="button xm-product-add" type="button" data-add-product="fruit-box">Add to cart</button></div></article>
+            <article class="xm-product" data-product-id="country-loaf"><a class="xm-product-image" href="#xm-latest-products"><img src="assets/images/category-bakery.jpg" alt="Freshly baked country bread" loading="lazy"></a><div class="xm-product-info"><span class="xm-product-category">Bakery</span><a class="xm-product-name" href="#xm-latest-products">Wholegrain Country Loaf</a><div class="xm-product-price">$5.50</div><button class="button xm-product-add" type="button" data-add-product="country-loaf">Add to cart</button></div></article>
+            <article class="xm-product" data-product-id="jasmine-rice"><a class="xm-product-image" href="#xm-latest-products"><img src="assets/images/category-pantry.jpg" alt="Long-grain pantry rice" loading="lazy"></a><div class="xm-product-info"><span class="xm-product-category">Pantry</span><a class="xm-product-name" href="#xm-latest-products">Jasmine Rice, 2 kg</a><div class="xm-product-price">$9.75</div><button class="button xm-product-add" type="button" data-add-product="jasmine-rice">Add to cart</button></div></article>
+            <article class="xm-product" data-product-id="garden-greens"><a class="xm-product-image" href="#xm-latest-products"><img src="assets/images/category-vegetables.jpg" alt="Fresh leafy vegetables" loading="lazy"></a><div class="xm-product-info"><span class="xm-product-category">Vegetables</span><a class="xm-product-name" href="#xm-latest-products">Garden Greens Bundle</a><div class="xm-product-price">$6.25</div><button class="button xm-product-add" type="button" data-add-product="garden-greens">Add to cart</button></div></article>
+            <article class="xm-product" data-product-id="snack-mix"><a class="xm-product-image" href="#xm-latest-products"><img src="assets/images/category-snacks.jpg" alt="A selection of crunchy snack foods" loading="lazy"></a><div class="xm-product-info"><span class="xm-product-category">Snacks</span><a class="xm-product-name" href="#xm-latest-products">Island Crunch Snack Mix</a><div class="xm-product-price">$4.99</div><button class="button xm-product-add" type="button" data-add-product="snack-mix">Add to cart</button></div></article>
+          </div>
+        </section>
+        <section class="xm-section xm-promo"><div><h2>Your weekly shop, made simpler</h2><p>Browse the store and find something delicious for everyone.</p></div><a class="xm-button" href="/shop/">Explore the shop</a></section>
+      </div>
+    </div>
+  </main>
+  <footer class="xm-footer">
+    <div class="xm-wrap">
+      <div class="xm-footer-grid">
+        <div class="xm-footer-brand"><a class="xm-footer-logo" href="/" aria-label="Xpranzo"><img src="assets/images/xpranzo-mark.svg" alt="" width="48" height="48"><span>Xpranzo</span></a><p>Fresh groceries, delivered to your door.</p></div>
+        <div class="xm-footer-column"><details open><summary><h3>Information</h3></summary><nav class="xm-footer-links" aria-label="Information links"><a href="/about/">About Us</a><a href="/delivery-information/">Delivery Information</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-and-conditions/">Terms &amp; Conditions</a><a href="/contact/">Contact Us</a></nav></details></div>
+        <div class="xm-footer-column"><details open><summary><h3>My Account</h3></summary><nav class="xm-footer-links" aria-label="My account links"><a href="/my-account/">My Account</a><a href="/my-account/orders/">Order History</a><a href="/my-account/wishlist/">Wish List</a><a href="/newsletter/">Newsletter</a><a href="/returns/">Returns</a></nav></details></div>
+        <div class="xm-footer-column"><details open><summary><h3>Extras</h3></summary><nav class="xm-footer-links" aria-label="Extra links"><a href="/brands/">Brands</a><a href="/affiliate/">Affiliate</a><a href="/shop/?on_sale=1">Deals</a></nav></details></div>
+        <div class="xm-footer-column xm-footer-contact"><h3>Contact</h3><p>Need help with your order or have a question?</p><a class="xm-footer-contact-link" href="/contact/">Contact our team</a></div>
+      </div>
+      <div class="xm-footer-bottom">© <span class="xm-current-year">2026</span> Xpranzo. All rights reserved.</div>
+    </div>
+  </footer>
+  <a class="xm-back-to-top" href="#top" aria-label="Back to top" aria-hidden="true" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 14 6-6 6 6"/></svg></a>
+  <div class="xm-cart-backdrop" data-cart-close hidden></div>
+  <aside id="xm-cart-drawer" class="xm-cart-drawer" role="dialog" aria-modal="true" aria-labelledby="xm-cart-title" aria-hidden="true" inert>
+    <header class="xm-cart-header"><div><span class="xm-cart-eyebrow">Xpranzo Market</span><h2 id="xm-cart-title">My Cart <span class="xm-cart-item-count">0 items</span></h2></div><button class="xm-cart-close" type="button" aria-label="Close cart">×</button></header>
+    <div class="xm-cart-fulfillment"><button class="is-active" type="button" aria-pressed="true">Delivery</button><button type="button" aria-pressed="false">Pickup</button></div>
+    <div class="xm-cart-scroll"><div class="xm-cart-store"><img class="xm-cart-store-logo" src="assets/images/xpranzo-mark.svg" alt="Xpranzo"><div><strong>Your neighbourhood market</strong><small>Fresh picks from Xpranzo</small></div></div>
+      <section class="xm-cart-items" aria-label="Items in your cart"></section>
+      <p class="xm-cart-empty" hidden>Your cart is empty. Add something fresh to get started.</p>
+      <button class="xm-cart-add-more" type="button">＋ <span>Add more items</span></button>
+      <section class="xm-cart-recommendations"><h3>Popular with your basket</h3><div class="xm-cart-recommendation-list"><article><img src="assets/images/category-fruit.jpg" alt="Tropical fruit" loading="lazy"><div><strong>Tropical Fruit Box</strong><span>$12.99</span></div><button type="button" data-add-product="fruit-box" aria-label="Add Tropical Fruit Box">＋</button></article><article><img src="assets/images/category-bakery.jpg" alt="Fresh bakery loaf" loading="lazy"><div><strong>Country Loaf</strong><span>$5.50</span></div><button type="button" data-add-product="country-loaf" aria-label="Add Wholegrain Country Loaf">＋</button></article></div></section>
+    </div>
+    <footer class="xm-cart-footer"><div class="xm-cart-subtotal"><span>Subtotal</span><strong class="xm-cart-subtotal-value">$0.00</strong></div><p>Delivery fees and taxes are calculated at checkout.</p><button class="xm-cart-checkout" type="button">Continue to checkout <span class="xm-cart-checkout-total">$0.00</span></button><button class="xm-cart-continue" type="button">Continue shopping</button><p class="xm-cart-demo-note" aria-live="polite"></p></footer>
+  </aside>
+  <script src="assets/js/storefront.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Keep site-specific and secret configuration out of this theme repository.
+wp-config.php
+*.sql
+*.sql.gz
+*.zip
+*.bak
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
